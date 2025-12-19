@@ -1,0 +1,145 @@
+//That Time I Got Reincarnated as a Slime
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "rimuru tempest") {
+        location.hash = "#rimuru-tempest"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "veldora tempest") {
+        location.hash = "#veldora-tempest"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "milim nava") {
+        location.hash = "#milim-nava"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "chloe aubert") {
+        location.hash = "#chloe-aubert"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "benimaru") {
+        location.hash = "#benimaru"; // scrolls to section
+    }
+});
+
+
+
+
+//Trinity Seven
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "lilith asami") {
+        location.hash = "#lilith-asami"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "akio fudou") {
+        location.hash = "#akio-fudou"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "levi kazama") {
+        location.hash = "#levi-kazama"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "arata kasuga") {
+        location.hash = "#arata-kasuga"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "arin kannazuki") {
+        location.hash = "#arin-kannazuki"; // scrolls to section
+    }
+});
+
+
+
+//Sakamoto Days
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "taro sakamoto") {
+        location.hash = "#taro-sakamoto"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "aoi sakamoto") {
+        location.hash = "#aoi-sakamoto"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "shin asakura") {
+        location.hash = "#shin-asakura"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "shaotang lu") {
+        location.hash = "#shaotang-lu"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "heisuke mashimo") {
+        location.hash = "heisuke-mashimo"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "yoichi nagumo") {
+        location.hash = "yoichi-nagumo"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "osaragi") {
+        location.hash = "osaragi"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "shishiba") {
+        location.hash = "shishiba"; // scrolls to section
+    }
+});
+
+document.getElementById("characterInput").addEventListener("change", function () {
+    if (this.value.toLowerCase() === "hana sakamoto") {
+        location.hash = "hana-sakamoto"; // scrolls to section
+    }
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
